@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Cutie</string>
+    <string name="focus_guard_service_label">Cutie Focus Guard</string>
+    <string name="focus_guard_service_description">Protects Boss from adult websites in Chrome and Google Search and speaks a sweet reminder: Boss main aapko aapki urja khatam nahi hone dungi.</string>
+    <string name="whatsapp_listener_label">Cutie WhatsApp Location Reply</string>
+    <string name="device_admin_label">Cutie 6s Intruder Lock</string>
+    <string name="device_admin_description">Allows Cutie to lock the screen automatically if someone else opens the phone and fails the 6-second voice check.</string>
+    <string name="creator_credit">Aawara created this app</string>
+    <string name="creator_instagram_handle">@zx_manish_nx</string>
+    <string name="creator_instagram_url">https://www.instagram.com/zx_manish_nx?fqnt=c3F2MTV6emZzdXNq</string>
+    <string name="urja_warning_line">Boss, main aapko aapki urja khatam nahi hone dungi!</string>
+    <string name="intruder_question_line">Tum kaun ho? Mere Boss kahan hain?</string>
+    <string name="intruder_pass_line">Han cutie chalane do</string>
+</resources>

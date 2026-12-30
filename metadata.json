@@ -1,0 +1,6 @@
+{
+  "name": "Cutie",
+  "description": "Personal Hindi/English AI companion with emotional voice chat, photo/video studio, voice cloning, call manager, mind memory, location auto-reply, and focus guard. Created by Aawara.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
